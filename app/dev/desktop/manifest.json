@@ -1,0 +1,8 @@
+{
+    "buildNumber": "48876187423",
+    "url": "https://static.pulsesync.dev/app/dev/versions/48876187423/index.html",
+    "localizationUrl": "https://static.pulsesync.dev/app/dev/versions/48876187423/locales",
+    "requiresDesktopApi": "^2.7.0",
+    "startupOverlay": true,
+    "artifactSha256": "f1b7933c7f907f0b331f9fc676cf8925257b61125991773dea4745556ca16438"
+}
