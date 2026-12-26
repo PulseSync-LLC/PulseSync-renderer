@@ -1,0 +1,81 @@
+{
+    "buildNumber": "48876187423",
+    "url": "https://static.pulsesync.dev/app/dev/versions/48876187423/index.html",
+    "localizationUrl": "https://static.pulsesync.dev/app/dev/versions/48876187423/locales",
+    "requiresDesktopApi": "^2.7.0",
+    "startupOverlay": true,
+    "artifactSha256": "f1b7933c7f907f0b331f9fc676cf8925257b61125991773dea4745556ca16438",
+    "versions": [
+        {
+            "buildNumber": "51870350111",
+            "sourceSha": "d5442a35a3ead58ee71568401079c1d287d2820d",
+            "url": "https://static.pulsesync.dev/app/dev/versions/51870350111/index.html",
+            "localizationUrl": "https://static.pulsesync.dev/app/dev/versions/51870350111/locales",
+            "requiresDesktopApi": "^2.13.0",
+            "startupOverlay": true,
+            "artifactSha256": "30ba49448a8c08eb01587f16c522f6cd8c6868b5763a43a0ad83253fdd0be055"
+        },
+        {
+            "buildNumber": "51598924725",
+            "sourceSha": "b5e8c96222e71cd7fbe35021d4482dfbab78875c",
+            "url": "https://static.pulsesync.dev/app/dev/versions/51598924725/index.html",
+            "localizationUrl": "https://static.pulsesync.dev/app/dev/versions/51598924725/locales",
+            "requiresDesktopApi": "^2.12.0",
+            "startupOverlay": true,
+            "artifactSha256": "84c7f5ee9bd7d9db4fafe451f0953681a83baec1bc512b0598c18a0f4b7ad54f"
+        },
+        {
+            "buildNumber": "51093362751",
+            "sourceSha": "b0e1a97bd1b98957fb71cb7ade9e2d9cce86a032",
+            "url": "https://static.pulsesync.dev/app/dev/versions/51093362751/index.html",
+            "localizationUrl": "https://static.pulsesync.dev/app/dev/versions/51093362751/locales",
+            "requiresDesktopApi": "^2.11.0",
+            "startupOverlay": true,
+            "artifactSha256": "3800afd8e827295df84e784d06b7ef52a4ec5a0d8d8c47bf942dfc3224232678"
+        },
+        {
+            "buildNumber": "50084119185",
+            "sourceSha": "a9f807c2d39d2132f2df4f4c6f3a2da334c19783",
+            "url": "https://static.pulsesync.dev/app/dev/versions/50084119185/index.html",
+            "localizationUrl": "https://static.pulsesync.dev/app/dev/versions/50084119185/locales",
+            "requiresDesktopApi": "^2.10.2",
+            "startupOverlay": true,
+            "artifactSha256": "101394e036c7d72310328da24ad1181057f2d8892f6405a1e747ea4d51a83683"
+        },
+        {
+            "buildNumber": "50062672854",
+            "sourceSha": "f821eb078532db68d8082b570c4e1d8121527355",
+            "url": "https://static.pulsesync.dev/app/dev/versions/50062672854/index.html",
+            "localizationUrl": "https://static.pulsesync.dev/app/dev/versions/50062672854/locales",
+            "requiresDesktopApi": "^2.10.1",
+            "startupOverlay": true,
+            "artifactSha256": "9d96f4ba9965bba90292a801b8a143930ba7632c8d5f7b8e31ee2041efc7f462"
+        },
+        {
+            "buildNumber": "49786092418",
+            "sourceSha": "06334bc04f737c7af2b76130a660deaa2a6549d4",
+            "url": "https://static.pulsesync.dev/app/dev/versions/49786092418/index.html",
+            "localizationUrl": "https://static.pulsesync.dev/app/dev/versions/49786092418/locales",
+            "requiresDesktopApi": "^2.10.0",
+            "startupOverlay": true,
+            "artifactSha256": "85299d67518876640821d79514c3a8ef2dae3ff2edc8f48ae218cdd4e40a4f1d"
+        },
+        {
+            "buildNumber": "49134050904",
+            "sourceSha": "1eeba32a4a980bf8fd6e6fe773e994a800f276a5",
+            "url": "https://static.pulsesync.dev/app/dev/versions/49134050904/index.html",
+            "localizationUrl": "https://static.pulsesync.dev/app/dev/versions/49134050904/locales",
+            "requiresDesktopApi": "^2.9.0",
+            "startupOverlay": true,
+            "artifactSha256": "6dffa1d52f8e4538bfe53adb3aa5b3d553560f3df1bf0a400d142907fcb14ca7"
+        },
+        {
+            "buildNumber": "48876187423",
+            "url": "https://static.pulsesync.dev/app/dev/versions/48876187423/index.html",
+            "localizationUrl": "https://static.pulsesync.dev/app/dev/versions/48876187423/locales",
+            "requiresDesktopApi": "^2.7.0",
+            "startupOverlay": true,
+            "artifactSha256": "f1b7933c7f907f0b331f9fc676cf8925257b61125991773dea4745556ca16438"
+        }
+    ]
+}
