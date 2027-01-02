@@ -1,0 +1,34 @@
+{
+    "buildNumber": "44895117309",
+    "url": "https://static.pulsesync.dev/app/beta/versions/44895117309/index.html",
+    "localizationUrl": "https://static.pulsesync.dev/app/beta/versions/44895117309/locales",
+    "requiresDesktopApi": "^2.0.0",
+    "artifactSha256": "d3afad989af88f01b88f2db7bfede5f64802f47c17b6ae1053f8f2bed008c0d0",
+    "versions": [
+        {
+            "buildNumber": "53053318326",
+            "sourceSha": "804aab3454703b6edfb02498c454a58632bd5d16",
+            "url": "https://static.pulsesync.dev/app/beta/versions/53053318326/index.html",
+            "localizationUrl": "https://static.pulsesync.dev/app/beta/versions/53053318326/locales",
+            "requiresDesktopApi": "^2.15.0",
+            "startupOverlay": true,
+            "artifactSha256": "4e79c6a257ce9204c5f68dc29bbed81f0fe27eec4014aa3b30376c5077c4f7e9"
+        },
+        {
+            "buildNumber": "52818559404",
+            "sourceSha": "0a541e6efed782b9b8ad577c625e8bf69769fb8d",
+            "url": "https://static.pulsesync.dev/app/beta/versions/52818559404/index.html",
+            "localizationUrl": "https://static.pulsesync.dev/app/beta/versions/52818559404/locales",
+            "requiresDesktopApi": "^2.15.0",
+            "startupOverlay": true,
+            "artifactSha256": "6e2268fbcf152d351c8fb0bc988db0d7613f4afaf9266d70d4726328bec0fc0d"
+        },
+        {
+            "buildNumber": "44895117309",
+            "url": "https://static.pulsesync.dev/app/beta/versions/44895117309/index.html",
+            "localizationUrl": "https://static.pulsesync.dev/app/beta/versions/44895117309/locales",
+            "requiresDesktopApi": "^2.0.0",
+            "artifactSha256": "d3afad989af88f01b88f2db7bfede5f64802f47c17b6ae1053f8f2bed008c0d0"
+        }
+    ]
+}
